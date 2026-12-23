@@ -26,3 +26,4 @@ Please cite:
 2. The exact software release used for results (tag `v1.1.0`).
 
 Use the metadata in `CITATION.cff` (GitHub "Cite this repository").
+For DOI-based citation workflows, Zenodo metadata is provided in `.zenodo.json`.
