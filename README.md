@@ -1,5 +1,28 @@
 # MIST-NORM v1.1
 
-Reproducible Python implementation of the MIST-NORM v1.1 model accompanying a manuscript draft. This repository will be populated with the publication-ready source and supporting files.
+Coupled advection-diffusion-accumulation framework for projecting near-field soil
+226Ra dynamics (0-10 cm depth) around phosphate fertilizer facilities under
+IPCC AR6 climate scenarios.
 
-See the complete source snapshot and tests in the following commit.
+## Repository layout
+- `mist_norm_v1_1.py` - Vectorized Python implementation of MIST-NORM v1.1.
+- `input_tables/model_parameters.csv` - Appendix Table A1 parameter inventory.
+- `input_tables/climate_scenarios.csv` - Historical and AR6 scenario rates.
+- `input_tables/apff_2024_observations.csv` - APFF 2024 HPGe zone summaries.
+- `CITATION.cff` - Software citation metadata.
+- `LICENSE` - MIT license.
+
+## Run
+```bash
+pip install -r requirements.txt
+python mist_norm_v1_1.py
+```
+
+Outputs are written to `outputs/`.
+
+## Citation
+Please cite:
+1. The manuscript (once accepted/published), and
+2. The exact software release used for results (tag `v1.1.0`).
+
+Use the metadata in `CITATION.cff` (GitHub "Cite this repository").

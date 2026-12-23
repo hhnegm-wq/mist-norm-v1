@@ -1,0 +1,27 @@
+Symbol,Parameter,Value,Units,Source_Basis
+n_theta,Angular grid sectors,72,sectors,5 deg spacing (0 to 355 deg)
+r_max,Maximum model radius,500.0,m,102 radial nodes (2 m plus 5-500 m)
+dt,Simulation timestep,0.08333333333333333,yr,Monthly stepping (1200 steps 1975-2075)
+lambda_ref,Reference spatial decay constant,0.0213,m^-1,Combined-transect fit (Sec 3.2)
+delta_lambda,Directional decay anisotropy,0.18,dimensionless,Per-transect fit (NW vs S)
+theta_0,Principal elongation azimuth,315.0,deg,Observed NW elongation
+kappa,Von Mises concentration,0.0,dimensionless,Uniform perimeter weighting
+u_ref,Reference wind speed (1975),3.5,m s^-1,Assiut WMO 62393 / EMA normal
+K_h,Horizontal turbulent diffusivity,5.0,m^2 s^-1,Neutral boundary-layer scale
+Scal,Calibrated deposition intensity,15.50,Bq kg^-1 yr^-1,Perimeter calibration (Eq. 16)
+C_bg,Local background 226Ra,33.2,Bq kg^-1,Upwind NNE reference (n=15; SD=3.7)
+C_Th_bg,Local background 232Th,16.2,Bq kg^-1,Companion APFF baseline
+C_K_bg,Local background 40K,348.0,Bq kg^-1,Companion APFF baseline
+T_ref,Reference temperature (1975),23.0,deg C,Assiut WMO 62393 / EMA normal
+P_ref,Reference precipitation (1975),5.0,mm yr^-1,Hyperarid Upper Egypt baseline
+gamma_T,Temperature emission sensitivity,0.035,deg C^-1,Literature proxy (+/-25% MC)
+alpha_u,Wind emission power exponent,0.50,dimensionless,Near-threshold proxy (+/-20% MC)
+lambda_Ra,226Ra radioactive decay,0.0004332169878499658,yr^-1,ln(2)/1600 yr
+k_l0,Hyperarid leaching rate constant,0.0018,yr^-1,Hyperarid calcareous soil
+alpha_l,Precipitation leaching exponent,1.2,dimensionless,Infiltration scaling
+k_r0,Flash-flood runoff rate constant,0.00096,yr^-1,Sheetwash removal
+beta_r,Runoff storm-depth exponent,1.5,dimensionless,Storm-depth scaling
+N_events,Mean annual storm frequency,2.5,yr^-1,Poisson storm arrival rate
+mean_I_ep,Mean storm event depth,2.0,mm,Exponential event depth
+seed,Random number generator seed,18,integer,Reproducible storm realization
+N_MC,Monte Carlo ensemble size,5000,realizations,Joint PI90 propagation

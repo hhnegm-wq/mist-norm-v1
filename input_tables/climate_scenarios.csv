@@ -1,0 +1,5 @@
+Scenario,Period,rT_degC_yr,rP_yr,ru_yr,Delta_T_degC,Delta_P_pct,Delta_u_pct,Source_Basis
+Historical,1975-2024,0.030,-0.003,0.002,1.47,-14.7,9.8,EMA / NOAA GHCN-M (WMO 62393)
+Stationary,2024-2075,0.000,0.000,0.000,0.00,0.0,0.0,Constant 2024 counterfactual
+SSP2-4.5,2024-2075,0.032,-0.002,0.002,1.63,-10.2,10.2,IPCC AR6 WGI Atlas SAH region
+SSP5-8.5,2024-2075,0.055,-0.005,0.004,2.81,-25.5,20.4,IPCC AR6 WGI Atlas SAH region

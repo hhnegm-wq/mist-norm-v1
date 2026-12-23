@@ -1,0 +1,6 @@
+Zone,r_m,n_samples,Measured_226Ra_Bq_kg,SD_Bq_kg,Role_Notes
+Background,250,15,33.2,3.7,Upwind NNE reference samples
+Perimeter,2,6,748.7,61.4,Calibration anchor (Eq. 16)
+Zone_I,25,15,549.8,95.2,Near-field validation zone
+Zone_II,75,12,173.1,34.9,Mid-field validation zone
+Zone_III,130,7,64.1,18.1,Outer transition validation zone

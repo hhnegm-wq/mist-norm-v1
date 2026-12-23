@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "MIST-NORM v1.1: A Coupled Advection-Diffusion-Accumulation Framework for Projecting Near-Field 226Ra Dynamics Around Phosphate Facilities Under IPCC AR6 Climate Scenarios"
+message: "If you use this software or input tables, please cite this repository and the associated manuscript."
+type: software
+version: 1.1.0
+date-released: 2026-12-23
+license: MIT
+repository-code: "https://github.com/hhnegm-wq/mist-norm-v1"
+authors:
+  - family-names: "Negm"
+    given-names: "Hani"
+    orcid: "https://orcid.org/0000-0002-9738-4500"
+keywords:
+  - NORM
+  - phosphate fertilizer
+  - radium-226
+  - advection-diffusion model
+  - soil accumulation
+  - IPCC AR6
+  - Monte Carlo uncertainty
