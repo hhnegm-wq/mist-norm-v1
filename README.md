@@ -27,3 +27,9 @@ Please cite:
 
 Use the metadata in `CITATION.cff` (GitHub "Cite this repository").
 For DOI-based citation workflows, Zenodo metadata is provided in `.zenodo.json`.
+
+Version-specific DOI for `v1.1.1`:
+[10.5281/zenodo.25581653](https://doi.org/10.5281/zenodo.25581653).
+
+Concept DOI for all versions:
+[10.5281/zenodo.25581652](https://doi.org/10.5281/zenodo.25581652).

@@ -6,6 +6,10 @@ version: 1.1.1
 date-released: 2026-12-24
 license: MIT
 repository-code: "https://github.com/hhnegm-wq/mist-norm-v1"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25581653"
+    description: "DOI for the archived v1.1.1 software release"
 authors:
   - family-names: "Negm"
     given-names: "Hani"
